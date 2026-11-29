@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
   Sparkle appcast for Bench (Mac). Served at https://getbench.app/appcast.xml.
-  No releases yet, so the channel has no <item> and Sparkle finds no update.
   scripts/release-mac.sh prints a ready <item> for each release; paste it at the
   top of <channel> (newest first).
 -->
@@ -11,5 +10,14 @@
     <link>https://getbench.app/appcast.xml</link>
     <description>Updates for Bench for Mac.</description>
     <language>en</language>
+    <item>
+      <title>Bench 1.0</title>
+      <pubDate>Sun, 29 Nov 2026 09:07:00 -0800</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Bench is a home for running your lab: today's priorities, projects, grants, papers, people, orders and deadlines, synced across your Mac and iPhone with iCloud.</p>]]></description>
+      <enclosure url="https://github.com/khybiske/bench-site/releases/download/mac-1.0-1/Bench-1.0-1.zip" type="application/octet-stream" sparkle:edSignature="SrK/hVatHHqzFDtrbTNRit3jtyq8pwFPOR/gUJUaenW3yea88vcBJFhpweEAK7lWIOzfHQpWoz9t7tLeeOXgBQ==" length="16930743" />
+    </item>
   </channel>
 </rss>
