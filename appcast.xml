@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sparkle appcast for Bench (Mac). Served at https://getbench.app/appcast.xml.
+  No releases yet, so the channel has no <item> and Sparkle finds no update.
+  scripts/release-mac.sh prints a ready <item> for each release; paste it at the
+  top of <channel> (newest first).
+-->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Bench</title>
+    <link>https://getbench.app/appcast.xml</link>
+    <description>Updates for Bench for Mac.</description>
+    <language>en</language>
+  </channel>
+</rss>
