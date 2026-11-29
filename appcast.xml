@@ -11,6 +11,15 @@
     <description>Updates for Bench for Mac.</description>
     <language>en</language>
     <item>
+      <title>Bench 1.0.1</title>
+      <pubDate>Sun, 29 Nov 2026 11:06:15 -0800</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Minor bug fixes.</p>]]></description>
+      <enclosure url="https://github.com/khybiske/bench-site/releases/download/mac-1.0.1-2/Bench-1.0.1-2.zip" type="application/octet-stream" sparkle:edSignature="4k396IvbRPzGUVd3+HCJvLm15CQbxapZGkxaY/VPRWzopPtPgzKT9yEj2H9HLbLACPMR3Nw6iWuqv8QW38MnCw==" length="16957207" />
+    </item>
+    <item>
       <title>Bench 1.0</title>
       <pubDate>Sun, 29 Nov 2026 09:07:00 -0800</pubDate>
       <sparkle:version>1</sparkle:version>
