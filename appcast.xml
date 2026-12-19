@@ -11,6 +11,15 @@
     <description>Updates for Bench for Mac.</description>
     <language>en</language>
     <item>
+      <title>Bench 1.1</title>
+      <pubDate>Sat, 19 Dec 2026 15:39:51 -0800</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A new way to deal with emails that need your attention: drag them into a small window as you read, then sort them later and turn the ones that matter into tasks.</p>]]></description>
+      <enclosure url="https://github.com/khybiske/bench-site/releases/download/mac-1.1-8/Bench-1.1-8.zip" type="application/octet-stream" sparkle:edSignature="FfVIk8kWtFjKR04Dis3URy2izqET2ePffT2GTGclDU7Gfygx97GUM1LsBmFWMhB6W+UrG6SiXAO1WgGFSDYBCA==" length="19105334" />
+    </item>
+    <item>
       <title>Bench 1.0.6</title>
       <pubDate>Tue, 15 Dec 2026 15:45:23 -0800</pubDate>
       <sparkle:version>7</sparkle:version>
