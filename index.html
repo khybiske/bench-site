@@ -234,6 +234,7 @@ h2 {
 section.small { padding: 96px 0; border-top: 1px solid var(--rule); }
 .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: 18px; overflow: hidden; margin-top: 40px; }
 .grid3 > div { background: var(--paper-2); padding: 26px 26px 28px; }
+.grid3 > .wide { grid-column: 1 / -1; }
 .grid3 h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 650; display: flex; gap: 10px; align-items: center; }
 .grid3 h3 span { font-size: 20px; }
 .grid3 p { margin: 0; color: var(--ink-2); font-size: 15px; }
@@ -302,6 +303,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space
         <li>Deadlines turn red, amber or orange as they get closer</li>
         <li>Push a task to tomorrow or the next workday with one tap</li>
         <li>Pin important emails and links right on a task</li>
+        <li>On the Mac, collect emails as you read and sort them into tasks later</li>
         <li>Star up to three things as your Focus Area, and they stay in view underneath</li>
       </ul>
     </div>
@@ -454,6 +456,7 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space
     <p class="eyebrow">And the small things</p>
     <h2 style="max-width: 16em">Built the way a lab actually runs</h2>
     <div class="grid3">
+      <div class="wide"><h3><span>📥</span> Email Triage on the Mac</h3><p>Drag emails that need your attention into a small window as you read. Later, go through them one at a time and turn the ones that matter into tasks.</p></div>
       <div><h3><span>☁️</span> Your iCloud, your data</h3><p>Everything syncs through your own iCloud account. There are no servers and no sign-up.</p></div>
       <div><h3><span>💻</span> Mac and iPhone</h3><p>Do the heavy data entry on the Mac and tick things off on your phone. Nearly every feature is on both.</p></div>
       <div><h3><span>🎙️</span> Siri</h3><p>Say "Add a Top Priority to Bench" from anywhere. Secondary Goals and Quick Wins work the same way.</p></div>
@@ -471,10 +474,10 @@ footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space
     <p>Bench is early and personal. This is a sneak peek for a few friends and colleagues who run labs, while I get it ready to share. If it looks useful to you, I'd love to hear what you think.</p>
     <div class="cards">
       <div class="card">
-        <p class="status">Mac · Version 1.0.1</p>
+        <p class="status">Mac · Version 1.1</p>
         <h3>Download for Mac</h3>
         <p>A signed download that keeps itself up to date.</p>
-        <a class="btn primary" href="https://github.com/khybiske/bench-site/releases/download/mac-1.0.1-2/Bench-1.0.1-2.zip">Download for Mac</a>
+        <a class="btn primary" href="https://github.com/khybiske/bench-site/releases/download/mac-1.1-8/Bench-1.1-8.zip">Download for Mac</a>
       </div>
       <div class="card">
         <p class="status">iPhone · Beta</p>
