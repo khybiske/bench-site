@@ -11,6 +11,17 @@
     <description>Updates for Bench for Mac.</description>
     <language>en</language>
     <item>
+      <title>Bench 1.2</title>
+      <pubDate>Sun, 20 Dec 2026 14:15:07 -0800</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p class="summary">Sort your emails on iPhone too.</p>
+<h3>Main stuff</h3><ul data-group="main"><li><b>Email Triage on iPhone.</b> Emails you add on the Mac now wait on your iPhone as well. Tap the tray button on Today to go through them one at a time: open the email in Mail, make a task, mark it done, or bring it back later. Swipe to look through the pile.</li><li><b>A new update window on the Mac</b> shows what's new and installs updates without getting in your way.</li></ul>
+<h3>Smaller stuff</h3><ul data-group="smaller"><li>The Focus Area pane now shrinks into a round button.</li></ul>]]></description>
+      <enclosure url="https://github.com/khybiske/bench-site/releases/download/mac-1.2-9/Bench-1.2-9.zip" type="application/octet-stream" sparkle:edSignature="yOKvOzHVnaMTF+RLRLzqpdGHvDwIIrsFZXsnNr7Ag+u0r8HRC9TU1PEqOLEkY5DRlIJd815u28bznU3Khyx5DA==" length="19226617" />
+    </item>
+    <item>
       <title>Bench 1.1</title>
       <pubDate>Sat, 19 Dec 2026 15:39:51 -0800</pubDate>
       <sparkle:version>8</sparkle:version>
